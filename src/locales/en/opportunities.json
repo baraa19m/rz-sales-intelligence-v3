@@ -1,0 +1,63 @@
+{
+  "description": "Ranked actions, cross-selling and customer growth.",
+  "tabsLabel": "Opportunity views",
+  "tabs": {
+    "weekly": "Weekly Actions",
+    "cross": "Cross-Selling",
+    "growth": "Customer Growth"
+  },
+  "unit": "customers",
+  "weekly": {
+    "title": "Weekly ranked actions",
+    "explanation": "Action explanation",
+    "columns": {
+      "rank": "Rank",
+      "customer": "Customer code",
+      "type": "Action type",
+      "priority": "Priority",
+      "value": "Expected value",
+      "reason": "Reason",
+      "feedback": "Feedback"
+    }
+  },
+  "cross": {
+    "customer": "Customer",
+    "product": "Product",
+    "title": "Product recommendations",
+    "columns": {
+      "rank": "Rank",
+      "product": "Recommended product",
+      "association": "Association strength",
+      "value": "Expected value",
+      "reason": "Reason"
+    },
+    "chartTitle": "Product association",
+    "x": "Product A",
+    "y": "Product B",
+    "explanation": "Recommendation explanation",
+    "msl": "MSL gap",
+    "peer": "Peer gap",
+    "rules": "Association rules"
+  },
+  "growth": {
+    "kpis": {
+      "customers": "Growth customers",
+      "value": "Expected growth value",
+      "gap": "Average gap vs peers"
+    },
+    "tableTitle": "Customer growth ranking",
+    "columns": {
+      "rank": "Rank",
+      "customer": "Customer code",
+      "current": "Current spend",
+      "peer": "Peer benchmark",
+      "gap": "Gap",
+      "potential": "Growth potential"
+    },
+    "chartTitle": "Customer spending vs peer benchmark",
+    "x": "Category",
+    "y": "Spend (JOD)",
+    "missing": "Missing categories",
+    "indicators": "Growth potential indicators"
+  }
+}

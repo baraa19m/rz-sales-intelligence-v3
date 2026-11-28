@@ -1,0 +1,100 @@
+/* All visual values live here. Components never hard-code colors or sizes. */
+:root {
+  --brand-navy: #002b5c;
+  --brand-navy-dark: #092954;
+  --brand-red: #e5282a;
+  --brand-red-tint: rgba(229, 40, 42, 0.1);
+  --danger-fill: #d92527;
+  --sidebar-text: #c9d5e6;
+  --sidebar-hover: rgba(255, 255, 255, 0.08);
+  --scrim: rgba(0, 43, 92, 0.5);
+
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --border: #d9e0e8;
+  --border-strong: #8091a8;
+  --text: #0f1b2d;
+  --text-secondary: #4a5a70;
+  --text-muted: #5f6f85;
+  --text-red: #c8201f;
+  --focus: #1f5fbf;
+  --link: #1f5fbf;
+  --primary: #002b5c;
+  --primary-hover: #092954;
+  --on-primary: #ffffff;
+
+  --success-fg: #176b40;
+  --success-bg: #e6f4ec;
+  --warning-fg: #8a4b00;
+  --warning-bg: #fff1db;
+  --danger-fg: #b42318;
+  --danger-bg: #fdecea;
+  --info-fg: #1d5fa8;
+  --info-bg: #e7f0fb;
+  --neutral-fg: #3b4a60;
+  --neutral-bg: #eaeef4;
+
+  --chart-1: #1f5fbf;
+  --chart-2: #e5282a;
+  --chart-3: #0b7f7b;
+  --chart-4: #b87400;
+  --chart-5: #7a4fb8;
+  --chart-6: #5a7a2b;
+  --chart-7: #c2437a;
+  --chart-8: #6b7785;
+  --chart-single: #002b5c;
+
+  --shadow-dropdown: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-modal: 0 12px 32px rgba(0, 0, 0, 0.2);
+
+  --font-sans: 'Quicksand', 'Tajawal', system-ui, sans-serif;
+  --fs-body: 0.875rem;
+  --lh-body: 1.375rem;
+}
+
+[data-theme='dark'] {
+  --bg: #0b1626;
+  --surface: #11233b;
+  --surface-2: #172d4a;
+  --border: #2a4668;
+  --border-strong: #587aa3;
+  --text: #e8eef6;
+  --text-secondary: #a9b8cc;
+  --text-muted: #8a9bb2;
+  --text-red: #ff6b6d;
+  --focus: #8dbbf5;
+  --link: #7db4f2;
+  --primary: #5b9be6;
+  --primary-hover: #7db4f2;
+  --on-primary: #06182f;
+
+  --success-fg: #5fd08f;
+  --success-bg: #12301f;
+  --warning-fg: #f5b454;
+  --warning-bg: #3a2810;
+  --danger-fg: #ff8a84;
+  --danger-bg: #3b1514;
+  --info-fg: #7db4f2;
+  --info-bg: #102a48;
+  --neutral-fg: #a9b8cc;
+  --neutral-bg: #172d4a;
+
+  --chart-1: #6aa6f0;
+  --chart-2: #ff6b6d;
+  --chart-3: #3cc7c1;
+  --chart-4: #f2b046;
+  --chart-5: #b392e8;
+  --chart-6: #9bc45a;
+  --chart-7: #ee7db0;
+  --chart-8: #a0aec0;
+  --chart-single: #5b9be6;
+}
+
+/* Arabic: Tajawal first, +1px body text, no letter-spacing */
+html[lang='ar'] {
+  --font-sans: 'Tajawal', 'Quicksand', system-ui, sans-serif;
+  --fs-body: 0.9375rem;
+  --lh-body: 1.5rem;
+  letter-spacing: 0;
+}

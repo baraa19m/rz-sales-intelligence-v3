@@ -1,0 +1,163 @@
+{
+  "description": "Users, mappings, settings and data management.",
+  "tabsLabel": "Administration sections",
+  "tabs": {
+    "users": "Users",
+    "mappings": "Mappings",
+    "msl": "MSL",
+    "settings": "Settings",
+    "schedule": "Schedule",
+    "audit": "Audit log",
+    "data": "Data Management"
+  },
+  "users": {
+    "title": "Users",
+    "add": "Add user",
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "lastSignIn": "Last sign-in"
+    },
+    "modal": {
+      "title": "Add user",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Account status",
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "mappings": {
+    "title": "Mappings",
+    "type": "Mapping type",
+    "add": "Add mapping",
+    "types": {
+      "segment": "Customer segment",
+      "rep": "Representative",
+      "channel": "Channel",
+      "region": "Region"
+    },
+    "columns": {
+      "source": "Source value",
+      "target": "Mapped to"
+    },
+    "modal": {
+      "title": "Add mapping",
+      "source": "Source value",
+      "target": "Mapped to"
+    }
+  },
+  "msl": {
+    "title": "MSL management",
+    "add": "Add MSL entry",
+    "columns": {
+      "sector": "Sector",
+      "category": "Category",
+      "product": "Product"
+    },
+    "modal": {
+      "title": "Add MSL entry",
+      "sector": "Sector",
+      "category": "Category",
+      "product": "Product"
+    }
+  },
+  "settings": {
+    "system": "System settings",
+    "thresholds": "Analytical thresholds",
+    "defaultLanguage": "Default language",
+    "dateFormat": "Date format",
+    "churn": "Churn risk threshold",
+    "decline": "Purchasing decline threshold",
+    "inactivity": "Inactivity window (days)"
+  },
+  "schedule": {
+    "title": "Update schedule",
+    "frequency": "Frequency",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "time": "Run time",
+    "lastRun": "Last run",
+    "nextRun": "Next run"
+  },
+  "audit": {
+    "title": "Audit log",
+    "columns": {
+      "time": "Time",
+      "user": "User",
+      "action": "Action",
+      "target": "Target",
+      "result": "Result"
+    }
+  },
+  "data": {
+    "stepperLabel": "Data import steps",
+    "steps": {
+      "select": "Select file",
+      "map": "Map columns",
+      "preview": "Preview",
+      "validate": "Validate",
+      "confirm": "Confirm"
+    },
+    "upload": {
+      "drop": "Drag and drop a file here",
+      "or": "or",
+      "choose": "Choose file",
+      "accepted": "CSV or Excel (.csv, .xlsx, .xls)",
+      "localOnly": "The file stays on this device. It is not uploaded or read.",
+      "name": "Name",
+      "size": "Size",
+      "type": "Type",
+      "none": "No file selected"
+    },
+    "map": {
+      "title": "Column mapping",
+      "source": "Source column",
+      "fields": {
+        "customerCode": "Customer code",
+        "date": "Date",
+        "rzNumber": "RZ Number",
+        "quantity": "Quantity",
+        "amount": "Amount",
+        "region": "Region",
+        "sector": "Sector",
+        "channel": "Channel",
+        "rep": "Representative"
+      }
+    },
+    "preview": {
+      "title": "Data preview"
+    },
+    "validate": {
+      "title": "Validation summary",
+      "rows": "Rows",
+      "valid": "Valid rows",
+      "warnings": "Warnings",
+      "errors": "Errors",
+      "quality": "Data quality report"
+    },
+    "confirm": {
+      "title": "Confirm and process",
+      "status": "Processing status",
+      "progress": "Progress",
+      "notStarted": "Not started",
+      "action": "Confirm and process"
+    },
+    "history": {
+      "title": "Upload history",
+      "columns": {
+        "file": "File",
+        "size": "Size",
+        "type": "Type",
+        "date": "Date",
+        "status": "Status"
+      }
+    },
+    "back": "Back",
+    "next": "Next"
+  }
+}

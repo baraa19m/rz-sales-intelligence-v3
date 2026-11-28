@@ -1,0 +1,130 @@
+{
+  "appName": "ذكاء مبيعات RZ",
+  "actions": {
+    "export": "تصدير",
+    "clearAll": "مسح الكل",
+    "retry": "حاول مرة أخرى",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "signOut": "تسجيل الخروج",
+    "filters": "التصفية",
+    "columns": "الأعمدة",
+    "openMenu": "فتح القائمة",
+    "collapseMenu": "طي القائمة",
+    "expandMenu": "توسيع القائمة",
+    "add": "إضافة",
+    "save": "حفظ",
+    "back": "رجوع",
+    "download": "تنزيل",
+    "skipToContent": "تخطي إلى المحتوى"
+  },
+  "empty": {
+    "noData": "لا توجد بيانات للعرض",
+    "awaiting": "بانتظار ربط البيانات",
+    "noCustomer": "لم يتم اختيار عميل",
+    "noModel": "بانتظار نتائج النموذج"
+  },
+  "disabled": {
+    "needsData": "يتطلب ربط البيانات"
+  },
+  "error": {
+    "generic": "حدث خطأ ما. حاول مرة أخرى.",
+    "forbidden": "ليست لديك صلاحية الوصول لهذه الصفحة"
+  },
+  "switchers": {
+    "toDark": "التبديل إلى المظهر الداكن",
+    "toLight": "التبديل إلى المظهر الفاتح",
+    "toArabic": "التبديل إلى اللغة العربية",
+    "toEnglish": "التبديل إلى اللغة الإنجليزية",
+    "languageButton": "EN"
+  },
+  "roles": {
+    "admin": "مدير النظام",
+    "executive": "تنفيذي",
+    "manager": "مدير مبيعات",
+    "rep": "مندوب مبيعات",
+    "analyst": "محلل"
+  },
+  "profile": {
+    "menu": "قائمة المستخدم",
+    "logoutTitle": "تسجيل الخروج؟",
+    "logoutBody": "سيتم إعادتك إلى صفحة تسجيل الدخول."
+  },
+  "table": {
+    "search": "بحث",
+    "searchPlaceholder": "بحث…",
+    "rowsPerPage": "عدد الصفوف",
+    "page": "صفحة {{page}} من {{count}}",
+    "results": "{{count}} نتيجة",
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "sortBy": "ترتيب حسب {{column}}"
+  },
+  "filters": {
+    "dateRange": "الفترة الزمنية",
+    "region": "المنطقة",
+    "sector": "القطاع",
+    "channel": "القناة",
+    "rep": "المندوب",
+    "brand": "العلامة التجارية",
+    "category": "الفئة",
+    "segment": "الشريحة",
+    "risk": "المخاطر",
+    "from": "من",
+    "to": "إلى",
+    "active": "{{count}} نشط",
+    "remove": "إزالة عامل التصفية {{name}}",
+    "presets": {
+      "last7": "آخر 7 أيام",
+      "last30": "آخر 30 يومًا",
+      "thisMonth": "هذا الشهر",
+      "thisQuarter": "هذا الربع",
+      "thisYear": "هذه السنة",
+      "custom": "مخصص"
+    },
+    "allOptions": "الكل",
+    "awaiting": "ستتوفر عوامل التصفية عند ربط البيانات."
+  },
+  "chart": {
+    "description": "{{title}}: لا توجد بيانات متاحة بعد"
+  },
+  "badges": {
+    "segment": {
+      "champions": "الأبطال",
+      "loyal": "الأوفياء",
+      "potential": "المحتملون",
+      "new": "الجدد",
+      "needsAttention": "بحاجة إلى اهتمام",
+      "atRisk": "معرضون للخطر",
+      "hibernating": "الخاملون",
+      "lost": "المفقودون"
+    },
+    "risk": {
+      "high": "مرتفع",
+      "medium": "متوسط",
+      "low": "منخفض"
+    },
+    "action": {
+      "winBack": "استرجاع",
+      "retain": "احتفاظ",
+      "crossSell": "بيع متقاطع",
+      "grow": "نمو"
+    }
+  },
+  "feedback": {
+    "title": "الملاحظات",
+    "contacted": "تم التواصل",
+    "orderPlaced": "تم تقديم طلب",
+    "notInterested": "غير مهتم",
+    "businessClosed": "النشاط مغلق",
+    "boughtCompetitor": "اشترى من منافس",
+    "notSuitable": "المنتج غير مناسب"
+  },
+  "units": {
+    "kb": "ك.ب"
+  },
+  "status": {
+    "awaiting": "بانتظار البيانات"
+  }
+}

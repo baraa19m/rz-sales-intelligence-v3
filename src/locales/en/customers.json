@@ -1,0 +1,55 @@
+{
+  "description": "Customer health, segmentation and risk.",
+  "tabsLabel": "Customer views",
+  "tabs": {
+    "directory": "Directory",
+    "segmentation": "Segmentation",
+    "risk": "Risk and Retention"
+  },
+  "status": {
+    "active": "Active",
+    "declining": "Declining",
+    "atRisk": "At risk",
+    "lost": "Lost",
+    "unit": "customers"
+  },
+  "directory": {
+    "title": "Customer directory",
+    "preview": "Open Customer 360 preview",
+    "columns": {
+      "code": "Code",
+      "sector": "Sector",
+      "region": "Region",
+      "rep": "Rep",
+      "segment": "Segment",
+      "status": "Status",
+      "risk": "Risk",
+      "lastPurchase": "Last purchase",
+      "totalSales": "Total sales"
+    }
+  },
+  "segmentation": {
+    "rfmTitle": "RFM segmentation",
+    "x": "Recency",
+    "y": "Frequency",
+    "legend": "Segments",
+    "matrixTitle": "Value vs growth potential",
+    "matrixX": "Current value",
+    "matrixY": "Growth potential"
+  },
+  "risk": {
+    "tableTitle": "Customer risk",
+    "alerts": "Customer category alerts",
+    "explanation": "Risk explanation",
+    "columns": {
+      "code": "Code",
+      "sector": "Sector",
+      "region": "Region",
+      "rep": "Rep",
+      "risk": "Risk",
+      "decline": "Purchasing decline",
+      "lastPurchase": "Last purchase",
+      "action": "Action"
+    }
+  }
+}

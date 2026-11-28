@@ -1,0 +1,7 @@
+{
+  "forbidden": { "title": "Access denied", "text": "You do not have access to this page." },
+  "notFound": { "title": "Page not found", "text": "The page you are looking for does not exist." },
+  "expired": { "title": "Session expired", "text": "Please sign in again to continue." },
+  "goHome": "Go to home page",
+  "signIn": "Sign in"
+}

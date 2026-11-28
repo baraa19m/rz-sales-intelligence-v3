@@ -1,0 +1,55 @@
+{
+  "description": "Product performance, classification and returns.",
+  "kpis": {
+    "products": "Products",
+    "sales": "Total Sales",
+    "returnRate": "Return Rate",
+    "slow": "Slow-moving products"
+  },
+  "units": {
+    "currency": "JOD",
+    "count": "count",
+    "percent": "%"
+  },
+  "abcxyz": {
+    "title": "ABC / XYZ classification",
+    "x": "Demand variability (XYZ)",
+    "y": "Sales value (ABC)"
+  },
+  "trend": {
+    "title": "Product performance trend",
+    "x": "Month",
+    "y": "Sales (JOD)"
+  },
+  "returns": {
+    "title": "Returns analysis",
+    "x": "Product",
+    "y": "Return rate"
+  },
+  "brand": {
+    "title": "Brand distribution",
+    "x": "Brand",
+    "y": "Share of sales"
+  },
+  "slow": {
+    "title": "Slow-moving products"
+  },
+  "table": {
+    "title": "Product performance",
+    "columns": {
+      "rzNumber": "RZ Number",
+      "name": "Name",
+      "category": "Category",
+      "brand": "Brand",
+      "abc": "ABC",
+      "xyz": "XYZ",
+      "sales": "Sales",
+      "returnRate": "Return rate"
+    }
+  },
+  "drawer": {
+    "title": "Product details",
+    "preview": "Preview details panel",
+    "empty": "No product selected"
+  }
+}

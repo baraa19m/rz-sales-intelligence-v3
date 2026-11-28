@@ -1,0 +1,30 @@
+{
+  "description": "Company-level performance at a glance.",
+  "kpis": {
+    "totalSales": "Total Sales",
+    "activeCustomers": "Active Customers",
+    "atRiskCustomers": "At-Risk Customers",
+    "growthOpportunities": "Growth Opportunities",
+    "totalInvoices": "Total Invoices",
+    "averageBasket": "Average Basket Value",
+    "returnRate": "Return Rate"
+  },
+  "units": { "currency": "JOD", "count": "count", "percent": "%" },
+  "trend": { "title": "Monthly sales trend", "x": "Month", "y": "Sales (JOD)" },
+  "yoy": { "title": "Current year vs previous year", "x": "Month", "y": "Sales (JOD)" },
+  "sector": { "title": "Sales by sector", "x": "Sector", "y": "Share of sales" },
+  "health": {
+    "title": "Customer health",
+    "active": "Active",
+    "declining": "Declining",
+    "atRisk": "At risk",
+    "lost": "Lost"
+  },
+  "concentration": { "title": "Sales concentration", "x": "Customers (ranked)", "y": "Cumulative share" },
+  "changes": {
+    "title": "Top performance changes",
+    "columns": { "item": "Item", "current": "Current period", "previous": "Previous period", "change": "Change" }
+  },
+  "priority": { "title": "Priority opportunities" },
+  "alerts": { "title": "Important business alerts" }
+}

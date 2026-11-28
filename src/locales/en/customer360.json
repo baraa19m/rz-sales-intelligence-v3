@@ -1,0 +1,80 @@
+{
+  "title": "Customer 360",
+  "description": "Full view of one customer.",
+  "breadcrumbRoot": "Customers",
+  "tabsLabel": "Customer 360 sections",
+  "header": {
+    "code": "Customer code",
+    "sector": "Sector",
+    "rep": "Assigned rep",
+    "status": "Status"
+  },
+  "tabs": {
+    "overview": "Overview",
+    "purchases": "Purchases",
+    "risk": "Risk and Growth",
+    "recommendations": "Recommendations",
+    "feedback": "Feedback"
+  },
+  "info": {
+    "title": "Customer information",
+    "region": "Region"
+  },
+  "kpis": {
+    "totalSales": "Total sales",
+    "frequency": "Purchase frequency",
+    "lastPurchase": "Last purchase"
+  },
+  "timeline": {
+    "title": "Purchase timeline",
+    "x": "Date",
+    "y": "Amount (JOD)"
+  },
+  "topProducts": {
+    "title": "Top products",
+    "x": "Product",
+    "y": "Sales (JOD)"
+  },
+  "history": {
+    "title": "Purchase history",
+    "columns": {
+      "date": "Date",
+      "product": "Product",
+      "category": "Category",
+      "quantity": "Quantity",
+      "amount": "Amount"
+    }
+  },
+  "riskCard": {
+    "title": "Segment, churn risk and explanation",
+    "segment": "Segment",
+    "churn": "Churn risk"
+  },
+  "growth": {
+    "title": "Growth potential vs peers",
+    "x": "Group",
+    "y": "Spend (JOD)"
+  },
+  "missing": {
+    "title": "Missing categories and MSL coverage",
+    "x": "Category",
+    "y": "Coverage"
+  },
+  "recs": {
+    "title": "Product recommendations",
+    "columns": {
+      "product": "Product",
+      "strength": "Strength",
+      "reason": "Explanation"
+    }
+  },
+  "feedbackHistory": {
+    "title": "Feedback history",
+    "columns": {
+      "date": "Date",
+      "user": "User",
+      "feedback": "Feedback"
+    }
+  },
+  "feedbackSend": "Send feedback"
+}

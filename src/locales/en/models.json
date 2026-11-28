@@ -1,0 +1,35 @@
+{
+  "description": "Monitoring of the nine analytical models.",
+  "fields": {
+    "name": "Name",
+    "version": "Version",
+    "status": "Status",
+    "lastRun": "Last run"
+  },
+  "detail": {
+    "title": "{{id}} details",
+    "select": "Select a model to see its details"
+  },
+  "metrics": {
+    "title": "Metrics vs baseline",
+    "x": "Metric",
+    "y": "Value"
+  },
+  "history": {
+    "title": "History and drift",
+    "x": "Run",
+    "y": "Metric value"
+  },
+  "alerts": {
+    "title": "Monitoring alerts"
+  },
+  "targets": {
+    "title": "Accuracy metrics and targets",
+    "columns": {
+      "metric": "Metric",
+      "value": "Value",
+      "baseline": "Baseline",
+      "target": "Target"
+    }
+  }
+}

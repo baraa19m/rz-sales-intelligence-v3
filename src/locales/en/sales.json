@@ -1,0 +1,73 @@
+{
+  "description": "Sales analysis by region, sector, channel, product and brand.",
+  "kpis": {
+    "totalSales": "Total Sales",
+    "totalInvoices": "Total Invoices",
+    "averageBasket": "Average Basket Value",
+    "returnRate": "Return Rate"
+  },
+  "units": {
+    "currency": "JOD",
+    "count": "count",
+    "percent": "%"
+  },
+  "trend": {
+    "title": "Sales trend",
+    "monthly": "Monthly",
+    "daily": "Daily",
+    "toggle": "Trend granularity",
+    "x": "Period",
+    "y": "Sales (JOD)"
+  },
+  "breakdown": {
+    "title": "Sales breakdown",
+    "label": "Breakdown dimension",
+    "region": "Region",
+    "sector": "Sector",
+    "channel": "Channel",
+    "product": "Product",
+    "brand": "Brand",
+    "y": "Sales (JOD)"
+  },
+  "reps": {
+    "title": "Sales representative performance",
+    "columns": {
+      "rep": "Rep",
+      "region": "Region",
+      "customers": "Customers",
+      "sales": "Sales",
+      "target": "Target",
+      "growth": "Growth"
+    }
+  },
+  "comparison": {
+    "title": "Period comparison",
+    "x": "Period",
+    "y": "Sales (JOD)"
+  },
+  "topBottom": {
+    "title": "Top and bottom products",
+    "x": "Product",
+    "y": "Sales (JOD)"
+  },
+  "decomposition": {
+    "title": "Growth decomposition",
+    "x": "Driver",
+    "y": "Change (JOD)"
+  },
+  "geo": {
+    "title": "Geographic distribution",
+    "x": "Region",
+    "y": "Sales (JOD)"
+  },
+  "table": {
+    "title": "Sales performance",
+    "columns": {
+      "item": "Item",
+      "sales": "Sales",
+      "invoices": "Invoices",
+      "share": "Share",
+      "growth": "Growth"
+    }
+  }
+}

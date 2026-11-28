@@ -1,0 +1,130 @@
+{
+  "appName": "RZ Sales Intelligence",
+  "actions": {
+    "export": "Export",
+    "clearAll": "Clear all",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "signOut": "Sign out",
+    "filters": "Filters",
+    "columns": "Columns",
+    "openMenu": "Open menu",
+    "collapseMenu": "Collapse menu",
+    "expandMenu": "Expand menu",
+    "add": "Add",
+    "save": "Save",
+    "back": "Back",
+    "download": "Download",
+    "skipToContent": "Skip to content"
+  },
+  "empty": {
+    "noData": "No data to display",
+    "awaiting": "Awaiting data integration",
+    "noCustomer": "No customer selected",
+    "noModel": "Awaiting model results"
+  },
+  "disabled": {
+    "needsData": "Needs data integration"
+  },
+  "error": {
+    "generic": "Something went wrong. Please try again.",
+    "forbidden": "You do not have access to this page"
+  },
+  "switchers": {
+    "toDark": "Switch to dark theme",
+    "toLight": "Switch to light theme",
+    "toArabic": "Switch language to Arabic",
+    "toEnglish": "Switch language to English",
+    "languageButton": "AR"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "executive": "Executive",
+    "manager": "Sales Manager",
+    "rep": "Sales Representative",
+    "analyst": "Analyst"
+  },
+  "profile": {
+    "menu": "User menu",
+    "logoutTitle": "Sign out?",
+    "logoutBody": "You will return to the sign-in page."
+  },
+  "table": {
+    "search": "Search",
+    "searchPlaceholder": "Search…",
+    "rowsPerPage": "Rows per page",
+    "page": "Page {{page}} of {{count}}",
+    "results": "{{count}} results",
+    "previous": "Previous page",
+    "next": "Next page",
+    "sortBy": "Sort by {{column}}"
+  },
+  "filters": {
+    "dateRange": "Date range",
+    "region": "Region",
+    "sector": "Sector",
+    "channel": "Channel",
+    "rep": "Representative",
+    "brand": "Brand",
+    "category": "Category",
+    "segment": "Segment",
+    "risk": "Risk",
+    "from": "From",
+    "to": "To",
+    "active": "{{count}} active",
+    "remove": "Remove filter {{name}}",
+    "presets": {
+      "last7": "Last 7 days",
+      "last30": "Last 30 days",
+      "thisMonth": "This month",
+      "thisQuarter": "This quarter",
+      "thisYear": "This year",
+      "custom": "Custom"
+    },
+    "allOptions": "All",
+    "awaiting": "Filters become available when data is connected."
+  },
+  "chart": {
+    "description": "{{title}}: no data available yet"
+  },
+  "badges": {
+    "segment": {
+      "champions": "Champions",
+      "loyal": "Loyal",
+      "potential": "Potential",
+      "new": "New",
+      "needsAttention": "Needs Attention",
+      "atRisk": "At Risk",
+      "hibernating": "Hibernating",
+      "lost": "Lost"
+    },
+    "risk": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "action": {
+      "winBack": "Win-back",
+      "retain": "Retain",
+      "crossSell": "Cross-sell",
+      "grow": "Grow"
+    }
+  },
+  "feedback": {
+    "title": "Feedback",
+    "contacted": "Contacted",
+    "orderPlaced": "Order placed",
+    "notInterested": "Not interested",
+    "businessClosed": "Business closed",
+    "boughtCompetitor": "Bought from competitor",
+    "notSuitable": "Product not suitable"
+  },
+  "units": {
+    "kb": "KB"
+  },
+  "status": {
+    "awaiting": "Awaiting data"
+  }
+}

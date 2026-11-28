@@ -1,0 +1,55 @@
+{
+  "description": "صحة العملاء والشرائح والمخاطر.",
+  "tabsLabel": "عروض العملاء",
+  "tabs": {
+    "directory": "الدليل",
+    "segmentation": "الشرائح",
+    "risk": "المخاطر والاحتفاظ"
+  },
+  "status": {
+    "active": "نشط",
+    "declining": "متراجع",
+    "atRisk": "معرض للخطر",
+    "lost": "مفقود",
+    "unit": "عميل"
+  },
+  "directory": {
+    "title": "دليل العملاء",
+    "preview": "فتح معاينة ملف العميل 360",
+    "columns": {
+      "code": "الرمز",
+      "sector": "القطاع",
+      "region": "المنطقة",
+      "rep": "المندوب",
+      "segment": "الشريحة",
+      "status": "الحالة",
+      "risk": "المخاطر",
+      "lastPurchase": "آخر شراء",
+      "totalSales": "إجمالي المبيعات"
+    }
+  },
+  "segmentation": {
+    "rfmTitle": "تجزئة RFM",
+    "x": "الحداثة",
+    "y": "التكرار",
+    "legend": "الشرائح",
+    "matrixTitle": "القيمة مقابل إمكانات النمو",
+    "matrixX": "القيمة الحالية",
+    "matrixY": "إمكانات النمو"
+  },
+  "risk": {
+    "tableTitle": "مخاطر العملاء",
+    "alerts": "تنبيهات فئات العملاء",
+    "explanation": "تفسير المخاطر",
+    "columns": {
+      "code": "الرمز",
+      "sector": "القطاع",
+      "region": "المنطقة",
+      "rep": "المندوب",
+      "risk": "المخاطر",
+      "decline": "تراجع الشراء",
+      "lastPurchase": "آخر شراء",
+      "action": "الإجراء"
+    }
+  }
+}
